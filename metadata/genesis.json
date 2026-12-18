@@ -1,0 +1,27 @@
+{
+  "config": {
+    "chainId": 63,
+    "networkId": 7,
+    "homesteadBlock": 0,
+    "gasRepriceBlock": 0,
+    "dieHardBlock": 0,
+    "gothamBlock": 0,
+    "defuseDifficultyBombBlock": 0,
+    "atlantisBlock": 0,
+    "aghartaBlock": 301243,
+    "phoenixBlock": 999983,
+    "thanosBlock": 2520000,
+    "magnetoBlock": 3985893,
+    "mystiqueBlock": 5520000,
+    "spiralBlock": 9957000,
+    "ecip1017EraRounds": 2000000
+  },
+  "nonce": "0x0",
+  "timestamp": "0x5d9676db",
+  "extraData": "0x70686f656e697820636869636b656e206162737572642062616e616e61",
+  "gasLimit": "0x2fefd8",
+  "difficulty": "0x20000",
+  "mixhash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+  "coinbase": "0x0000000000000000000000000000000000000000",
+  "alloc": {}
+}
